@@ -63,19 +63,19 @@
         {
           "type": "font",
           "name": "FONT_NUM_16",
-          "file": "fonts/arialn-bold.ttf",
+          "file": "fonts/archivo-narrow-bold.ttf",
           "characterRegex": "[0-9/%C.\\-() ]"
         },
         {
           "type": "font",
           "name": "FONT_NUM_20",
-          "file": "fonts/arialn-bold.ttf",
+          "file": "fonts/archivo-narrow-bold.ttf",
           "characterRegex": "[0-9/%C.\\-() ]"
         },
         {
           "type": "font",
           "name": "FONT_NUM_28",
-          "file": "fonts/arialn-bold.ttf",
+          "file": "fonts/archivo-narrow-bold.ttf",
           "characterRegex": "[0-9/%C.\\-() ]"
         }
       ]
